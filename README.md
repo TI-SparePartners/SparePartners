@@ -2,21 +2,15 @@
 
 ### Tecnologia, gestão e inovação para transformar operações.
 
-\<p align="center">
-&#x20; \<strong>Execução | Logística | Operações de MRO | Supply Chain | Gestão de Ativos\</strong>
-\</p>
+**Execução | Logística | Operações de MRO | Supply Chain | Gestão de Ativos**
 
-\<p align="center">
-&#x20; \<a href="[https://sparepartners.com.br/](https://sparepartners.com.br/)">Site Oficial\</a> •
-&#x20; \<a href="[https://sparepartners.com.br/solucoes-spare-partners/](https://sparepartners.com.br/solucoes-spare-partners/)">Nossas Soluções\</a> •
-&#x20; \<a href="[https://www.linkedin.com/company/spare-partners/](https://www.linkedin.com/company/spare-partners/)">LinkedIn\</a>
-\</p>
+[🌐 Site Oficial](https://sparepartners.com.br/) • [Nossas Soluções](https://sparepartners.com.br/solucoes-spare-partners/) • [LinkedIn](https://www.linkedin.com/company/spare-partners/)
 
 ---
 
-## Sobre a Spare Partners
+## Sobre a SparePartners
 
-A **Spare Partners Log & Tech** é especialista em Gestão do Supply Chain, oferecendo soluções inovadoras que integram tecnologia, consultoria e excelência operacional.
+A **SparePartners Log & Tech** é especialista em Gestão do Supply Chain, oferecendo soluções inovadoras que integram tecnologia, consultoria e excelência operacional.
 
 Atuamos na gestão de ativos industriais, logística, materiais de MRO e operações de almoxarifado, acompanhando toda a jornada dos materiais e equipamentos, desde o planejamento de manutenção até sua aplicação, destinação e venda de inservíveis.
 
@@ -38,26 +32,26 @@ Unimos conhecimento técnico, experiência de mercado e soluções tecnológicas
 
 Desenvolvemos e integramos soluções para apoiar diferentes necessidades operacionais e estratégicas.
 
-| Solução                                | Aplicação                                            |
-| -------------------------------------- | ---------------------------------------------------- |
-| Gestão Integrada da Logística          | Gestão da cadeia de materiais e equipamentos         |
-| Sistema de Gestão de Armazéns          | Controle e visibilidade das operações de armazenagem |
-| Sistema de Inventário                  | Gestão e controle de inventários                     |
-| Checklist Digital                      | Rotinas operacionais, inspeções e auditorias         |
-| Gestão de Falhas                       | Monitoramento de ações e processos operacionais      |
-| Monitoramento de Fadiga                | Prevenção ativa de acidentes                         |
-| Monitoramento de Temperatura e Umidade | Controle remoto das condições ambientais             |
-| e-FISPQ                                | Disponibilização digital de fichas de segurança      |
-| Gestão de EPIs e Ferramentas           | Controle de equipamentos de proteção e ferramentas   |
-| BI e Dashboards                        | Consolidação e análise de informações                |
-| Planejamento de Estoques               | Simulação de cenários e otimização de estoques       |
-| Inbound Management                     | Controle de recebimentos e pagamentos                |
-| Spend Management                       | Identificação de oportunidades de redução de custos  |
-| Soluções de IoT                        | Monitoramento inteligente de ativos                  |
-| Gestão de Reparo de Equipamentos       | Controle de materiais recuperáveis                   |
-| Suporte à Manutenção                   | Apoio ao planejamento e gestão da manutenção         |
-| Gestão de Frotas e Combustíveis        | Otimização de rotas e controle de combustíveis       |
-| Gestão de Inservíveis e Obsoletos      | Identificação, destinação e comercialização          |
+| Solução | Aplicação |
+|---|---|
+| Gestão Integrada da Logística | Gestão da cadeia de materiais e equipamentos |
+| Sistema de Gestão de Armazéns | Controle e visibilidade das operações de armazenagem |
+| Sistema de Inventário | Gestão e controle de inventários |
+| Checklist Digital | Rotinas operacionais, inspeções e auditorias |
+| Gestão de Falhas | Monitoramento de ações e processos operacionais |
+| Monitoramento de Fadiga | Prevenção ativa de acidentes |
+| Monitoramento de Temperatura e Umidade | Controle remoto das condições ambientais |
+| e-FISPQ | Disponibilização digital de fichas de segurança |
+| Gestão de EPIs e Ferramentas | Controle de equipamentos de proteção e ferramentas |
+| BI e Dashboards | Consolidação e análise de informações |
+| Planejamento de Estoques | Simulação de cenários e otimização de estoques |
+| Inbound Management | Controle de recebimentos e pagamentos |
+| Spend Management | Identificação de oportunidades de redução de custos |
+| Soluções de IoT | Monitoramento inteligente de ativos |
+| Gestão de Reparo de Equipamentos | Controle de materiais recuperáveis |
+| Suporte à Manutenção | Apoio ao planejamento e gestão da manutenção |
+| Gestão de Frotas e Combustíveis | Otimização de rotas e controle de combustíveis |
+| Gestão de Inservíveis e Obsoletos | Identificação, destinação e comercialização |
 
 ## Tecnologia aplicada à eficiência
 
@@ -78,15 +72,15 @@ Por isso, trabalhamos com soluções modulares e personalizadas, integrando proc
 
 Nossa metodologia é baseada em três etapas:
 
-**1. Conhecer e diagnosticar**
+### 1. Conhecer e diagnosticar
 
 Entendemos a realidade da empresa, avaliamos os processos existentes e identificamos oportunidades de melhoria.
 
-**2. Planejar e recomendar**
+### 2. Planejar e recomendar
 
 Estruturamos um conjunto de serviços e soluções tecnológicas adequado às necessidades do negócio.
 
-**3. Implementar e evoluir**
+### 3. Implementar e evoluir
 
 Implementamos as soluções de forma completa ou gradual, por módulos, acompanhando a evolução dos resultados.
 
@@ -116,18 +110,20 @@ Estamos presentes no Brasil e no Peru, levando conhecimento, inovação e soluç
 
 Acreditamos na integração entre pessoas, processos e tecnologia para construir operações mais eficientes, inteligentes e sustentáveis.
 
-**Spare Partners Log & Tech**
+### SparePartners Log & Tech
 
-🌐 [https://sparepartners.com.br/](https://sparepartners.com.br/)
+🌐 **Site:** [https://sparepartners.com.br/](https://sparepartners.com.br/)
 
-📧 [contato@sparepartners.com.br](mailto\:contato@sparepartners.com.br)
+📧 **E-mail:** [contato@sparepartners.com.br](mailto:contato@sparepartners.com.br)
 
-📞 (11) 2680-9394
+📞 **Telefone:** (11) 2680-9394
 
-📍 Brasil | Peru
+📍 **Presença:** Brasil | Peru
 
 ---
 
-\<p align="center">   \<strong>SPARE PARTNERS LOG & TECH\</strong>\<br>   Tecnologia e gestão para gerar valor e inovação. \</p>
+**SparePartners Log & Tech**
 
-\<p align="center">   © Spare Partners Log & Tech \</p>
+*Tecnologia e gestão para gerar valor e inovação.*
+
+© SparePartners Log & Tech
