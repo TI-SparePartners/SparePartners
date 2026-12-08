@@ -1,4 +1,4 @@
-# Spare Partners Log & Tech
+# SparePartners Log & Tech
 
 ### Tecnologia, gestão e inovação para transformar operações.
 
